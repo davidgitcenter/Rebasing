@@ -7,4 +7,5 @@ public class Class1
 	}
 
 	public double Age { get; set; }
+	public String Name { get; set; }
 }
